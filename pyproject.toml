@@ -9,12 +9,32 @@ description = "Discover Wine prefixes and runners, scan for Windows executables,
 readme = "README.md"
 license = { text = "MIT" }
 requires-python = ">=3.10"
+keywords = ["wine", "proton", "linux", "cli", "tui", "textual", "launcher", "wineprefix"]
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Environment :: Console",
+    "Intended Audience :: End Users/Desktop",
+    "Intended Audience :: Developers",
+    "License :: OSI Approved :: MIT License",
+    "Operating System :: POSIX :: Linux",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Topic :: System :: Systems Administration",
+    "Topic :: Utilities",
+]
 dependencies = [
     "textual>=0.80.0",
     "click>=8.1.0",
     "pyyaml>=6.0",
     "tomli-w>=1.0.0",
 ]
+
+[project.urls]
+Homepage = "https://github.com/mmalborzi1384/wine-manager"
+Repository = "https://github.com/mmalborzi1384/wine-manager"
+Issues = "https://github.com/mmalborzi1384/wine-manager/issues"
 
 [project.scripts]
 wine-manager = "wine_manager.cli:main"
